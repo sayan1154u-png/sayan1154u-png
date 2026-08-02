@@ -1,5 +1,5 @@
 # 💫 About Me:
- i'm sayan bairagi <br>i;m a Web Developer<br> | Student at Brainware University<br> Tech Stack: JavaScript, Python, Web Technologies<br> Passionate about building clean, functional web applications and continuous learning.<br>
+ i'm sayan bairagi <br>i;m a Web Developer<br> | Student at Brainware University<br> Tech Stack: JavaScript, Python, Web Technologies<br> Passionate about building clean, functional web applications and continuous learning.Also work on a project <br>
 
 
 ## 🌐 Socials:
@@ -18,4 +18,4 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=sayan1154u-png&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRF ( https://gprm.itsvg.in ) -->
